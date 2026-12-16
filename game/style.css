@@ -1,0 +1,20 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #fff6e0;
+  color: #2b2118;
+  font-family: Georgia, 'Times New Roman', serif;
+  text-align: center;
+}
+#game {
+  display: block;
+  margin: 0 auto;
+  width: 1024px;
+  height: 640px;
+  cursor: crosshair;
+}
+.help {
+  margin: 8px auto;
+  font-size: 14px;
+  color: #6b5a44;
+}
